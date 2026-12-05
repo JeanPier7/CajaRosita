@@ -78,7 +78,7 @@ public class Ejercicio01 {
 		btnNewButton.setBounds(338, 7, 88, 22);
 		frmMochila.getContentPane().add(btnNewButton);
 		
-		btnBorrar = new JButton("Borrar");
+		btnBorrar = new JButton("Limpiar");
 		btnBorrar.setBounds(338, 32, 88, 22);
 		frmMochila.getContentPane().add(btnBorrar);
 		
